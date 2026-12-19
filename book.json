@@ -1,0 +1,27 @@
+{
+  "slug": "reliable-ai-systems",
+  "title": "Reliable AI Systems",
+  "subtitle": "Federated, Explainable, and Physics-informed Intelligence",
+  "name": "Reliable AI Systems: Federated, Explainable, and Physics-informed Intelligence",
+  "year": 2027,
+  "isbn": "978-3-032-48405-5",
+  "ebook": "978-3-032-48406-2",
+  "doi": "",
+  "publisher": "Springer",
+  "series": "Springer Series in Reliability Engineering",
+  "status": "Forthcoming",
+  "due": "24 May 2027",
+  "kind": "Edited book",
+  "people": [
+    "Kim Phuc Tran"
+  ],
+  "role": "Editor",
+  "url": "https://link.springer.com/book/9783032484055",
+  "question": "Will a temperature model travel to a warmer factory?",
+  "topic": "Federated thermal prediction",
+  "description": "Three sites share regression summaries to fit two models for the next minute. At a fourth site, change the air temperature or cooling rate and compare each model with carrying the last reading forward.",
+  "study": "Compare site D with A–C. Change cooling while holding the ambient shift fixed. Which physical assumption has stopped transferring?",
+  "lab_id": "02",
+  "repository": "https://github.com/kimphuctran/reliable-ai-systems",
+  "lab_url": "https://kimphuctran.github.io/reliable-ai-systems/"
+}
