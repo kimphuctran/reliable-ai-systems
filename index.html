@@ -90,8 +90,8 @@ nav .actions{gap:10px 16px}
 <nav><a href="https://kimphuctran.github.io/book-labs/"><strong>Book labs</strong>　/　Kim Phuc Tran</a><div class="actions"><a href="https://kimphuctran.github.io/book-labs/">All books</a><a href="https://github.com/kimphuctran/reliable-ai-systems">GitHub ↗</a><select id="language" aria-label="Language">
 <option lang="en" value="en">English</option>
 <option lang="fr" value="fr">Français</option>
-<option lang="vi" value="vi">Tiếng Việt</option>
 <option lang="nl" value="nl">Nederlands</option>
+<option lang="vi" value="vi">Tiếng Việt</option>
 </select></div></nav>
 <div class="hero"><div><div class="kicker">Lab 02　 /　Federated thermal prediction</div><h1>Will a temperature model travel to a warmer factory?</h1></div>
 <div class="book"><div class="kicker">Springer · Forthcoming 24 May 2027</div><a lang="en" href="https://link.springer.com/book/9783032484055">Reliable AI Systems: Federated, Explainable, and Physics-informed Intelligence ↗</a><p>Editor · Kim Phuc Tran</p></div></div>
@@ -171,11 +171,8 @@ const strings={
 };
 const language=document.getElementById('language');
 const supported=['en','fr','vi','nl'];
-const preference='kpt-lab-language';
 const requested=new URL(location.href).searchParams.get('lang');
-let saved='';
-try{saved=localStorage.getItem(preference)}catch{}
-let locale=[requested,saved,'en'].find(code=>supported.includes(code));
+let locale=supported.includes(requested)?requested:'en';
 function t(key,...args){
  const translated=strings[key]?.[supported.indexOf(locale)-1]??key;
  return args.length ? translated.replace(/\{(\d+)\}/g,(_,i)=>args[i]) : translated;
@@ -201,9 +198,6 @@ function setLanguage(next,manual=false){
  document.documentElement.lang=locale;
  document.title=t(originalTitle);
  localize.forEach(update=>update());
- if(manual||supported.includes(requested)){
-  try{localStorage.setItem(preference,locale)}catch{}
- }
  if(manual){
   try{
    const url=new URL(location.href);
