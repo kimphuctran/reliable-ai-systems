@@ -1,5 +1,7 @@
 # Reliable AI Systems: Federated, Explainable, and Physics-informed Intelligence
 
+**English** · [Français](README.fr.md) · [Nederlands](README.nl.md) · [Tiếng Việt](README.vi.md)
+
 Editor · Kim Phuc Tran  
 Springer · Forthcoming 24 May 2027 · Springer Series in Reliability Engineering
 
