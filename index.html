@@ -83,6 +83,15 @@ nav .actions{gap:10px 16px}
 .rhead select{width:auto;text-overflow:ellipsis}
 @media(max-width:735px){nav .actions{width:100%;gap:8px 13px}#language{margin-left:auto}}
 @media(max-width:520px){.bar{grid-template-columns:1fr max-content;gap:6px 10px}.bar .track{grid-row:2;grid-column:1/-1}.bar .val{grid-column:2;grid-row:1}.rhead select{width:100%}.rhead select,.panel button{white-space:normal}}
+
+.aims{display:grid;grid-template-columns:1fr 1.15fr 1fr;gap:22px;border-block:1px solid var(--line);margin:0 0 20px;padding:14px 0;font-size:14px;line-height:1.45;overflow-wrap:anywhere}
+.aims>div+div{padding-left:22px;border-left:1px solid var(--line)}
+.aims dt{font-weight:700;color:var(--acc);margin-bottom:4px}
+.aims dd{margin:0}
+.aims details{background:none;border:0;box-shadow:none;padding:0;margin:6px 0 0;overflow:visible}
+.aims summary{font-size:14px;font-weight:600;color:var(--acc);padding:3px 0;cursor:pointer}
+.aims p{margin-top:5px}
+@media(max-width:800px){.aims{grid-template-columns:1fr;gap:10px;padding:12px 0;margin-bottom:14px}.aims>div+div{padding:0;border:0}.aims dt{margin:0 5px 0 0}.aims dt,.aims dd{display:inline}.aims details{margin-top:3px}}
 </style>
 </head>
 <body>
@@ -98,6 +107,12 @@ nav .actions{gap:10px 16px}
 </div></header>
 <main class="wrap">
 <p class="intro">Three sites share regression summaries to fit two models for the next minute. At a fourth site, change the air temperature or cooling rate and compare each model with carrying the last reading forward.</p>
+<dl class="aims">
+<div><dt>Learning objective</dt> <dd>Test how a change in cooling affects the accuracy of two temperature forecasts at a new site.</dd></div>
+<div><dt>First comparison</dt> <dd>Keep site D at +12 °C. Pin the comparison at cooling factor 1, then try 1.5. Which model has the lower RMSE each time?
+<details class="solution"><summary>Check your result</summary><p>At D, the heat model wins at 1 (0.182 vs 1.328 °C). At 1.5 the raw model wins (0.830 vs 1.491 °C).</p></details></dd></div>
+<div><dt>Why it matters</dt> <dd>A model that handles warmer air can still lose accuracy when the machine sheds heat at a different rate.</dd></div>
+</dl>
 <div class="grid"><aside><div class="panel"><div class="line"><h2>Experiment</h2><button id="reset">Reset</button></div><div id="inputs"></div></div>
 <div class="prompt"><div class="kicker">Try this</div><p>Compare site D with A–C. Change cooling while holding the ambient shift fixed. Which physical assumption has stopped transferring?</p></div></aside>
 <div>
@@ -116,6 +131,14 @@ const slug='reliable-ai-systems', model={"axes":[["shift","Ambient change at D (
 
 // All translations are local so the saved HTML also works offline.
 const strings={
+  "Learning objective": ["Objectif pédagogique","Mục tiêu học tập","Leerdoel"],
+  "First comparison": ["Première comparaison","So sánh đầu tiên","Eerste vergelijking"],
+  "Why it matters": ["Enjeu pratique","Ý nghĩa thực tiễn","Waarom dit telt"],
+  "Check your result": ["Vérifier le résultat","Đối chiếu kết quả","Controleer je uitkomst"],
+  "Test how a change in cooling affects the accuracy of two temperature forecasts at a new site.": ["Évaluer l’effet d’un changement de refroidissement sur la précision de deux prévisions de température dans une nouvelle usine.","Đánh giá tác động của sự thay đổi tốc độ làm mát đến độ chính xác của hai mô hình dự báo nhiệt độ ở nhà máy mới.","Onderzoek hoe een andere koeling de nauwkeurigheid van twee temperatuurvoorspellingen in een nieuwe fabriek beïnvloedt."],
+  "Keep site D at +12 °C. Pin the comparison at cooling factor 1, then try 1.5. Which model has the lower RMSE each time?": ["À D, gardez un écart de +12 °C. Fixez la référence avec un facteur de refroidissement de 1, puis essayez 1,5. Quel modèle minimise la RMSE dans chaque cas ?","Giữ mức tăng nhiệt độ ở D là 12 °C. Ghim kết quả khi hệ số làm mát bằng 1, rồi thử 1,5. Ở mỗi mức, mô hình nào có RMSE thấp hơn?","Houd het verschil bij D op +12 °C. Zet de vergelijking vast bij koelfactor 1 en kies daarna 1,5. Welk model heeft telkens de laagste RMSE?"],
+  "A model that handles warmer air can still lose accuracy when the machine sheds heat at a different rate.": ["Un modèle qui s’adapte à un air plus chaud peut perdre en précision si la machine dissipe la chaleur à un autre rythme.","Mô hình có thể dự báo tốt khi không khí ấm lên nhưng kém chính xác khi tốc độ tản nhiệt của máy thay đổi.","Een model dat warmere lucht goed aankan, kan minder nauwkeurig worden als de machine anders afkoelt."],
+  "At D, the heat model wins at 1 (0.182 vs 1.328 °C). At 1.5 the raw model wins (0.830 vs 1.491 °C).": ["À D, le modèle thermique est plus précis à 1 (0,182 contre 1,328 °C). À 1,5, le modèle sur données brutes l’emporte (0,830 contre 1,491 °C).","Ở D, mô hình nhiệt có sai số thấp hơn khi hệ số bằng 1 (0,182 so với 1,328 °C). Khi hệ số bằng 1,5, mô hình dữ liệu thô tốt hơn (0,830 so với 1,491 °C).","Bij D is het warmtemodel nauwkeuriger bij 1 (0,182 tegen 1,328 °C). Bij 1,5 wint het model met ruwe gegevens (0,830 tegen 1,491 °C)."],
   "Language": ["Langue","Ngôn ngữ","Taal"],
   "All books": ["Tous les livres","Tất cả sách","Alle boeken"],
   "Editor": ["Sous la direction de","Chủ biên","Redacteur"],
