@@ -31,7 +31,9 @@ h1{font:normal clamp(33px,3.55vw,52px)/1.07 Georgia,'Times New Roman',serif;lett
 .book a{display:block;font:normal 20px/1.25 Georgia,serif;margin:7px 0 9px}
 .book p{font-size:13px;color:#d4e5e9}
 .book .kicker{color:var(--gold);letter-spacing:1.1px}
-.intro{font-size:17px;color:#324d56;padding:20px 0 21px;max-width:970px}
+.intro{font-size:16px;color:#324d56;padding:16px 0;max-width:1060px}
+.intro strong{font-size:14px;color:var(--acc);margin-right:5px}
+.intro .purpose{color:var(--ink);font-weight:550}
 .grid{display:grid;grid-template-columns:325px minmax(0,1fr);align-items:start;gap:22px}
 .panel,details{border:1px solid var(--line);border-radius:11px;background:#fff}
 .panel{padding:21px 23px}
@@ -106,7 +108,7 @@ nav .actions{gap:10px 16px}
 <div class="book"><div class="kicker">Springer · Forthcoming 24 May 2027</div><a lang="en" href="https://link.springer.com/book/9783032484055">Reliable AI Systems: Federated, Explainable, and Physics-informed Intelligence ↗</a><p>Editor · Kim Phuc Tran</p></div></div>
 </div></header>
 <main class="wrap">
-<p class="intro">Three sites share regression summaries to fit two models for the next minute. At a fourth site, change the air temperature or cooling rate and compare each model with carrying the last reading forward.</p>
+<p class="intro"><strong>Purpose</strong> <span class="purpose">Decide which forecasting model to take to a new factory.</span> Three sites share regression summaries to fit two models for the next minute. At a fourth site, change the air temperature or cooling rate and compare each model with carrying the last reading forward.</p>
 <dl class="aims">
 <div><dt>Learning objective</dt> <dd>Test how a change in cooling affects the accuracy of two temperature forecasts at a new site.</dd></div>
 <div><dt>First comparison</dt> <dd>Keep site D at +12 °C. Pin the comparison at cooling factor 1, then try 1.5. Which model has the lower RMSE each time?
@@ -131,6 +133,8 @@ const slug='reliable-ai-systems', model={"axes":[["shift","Ambient change at D (
 
 // All translations are local so the saved HTML also works offline.
 const strings={
+  "Purpose": ["But de l’expérience","Mục đích","Doel van de proef"],
+  "Decide which forecasting model to take to a new factory.": ["Choisir le modèle de prévision à utiliser dans une nouvelle usine.","Chọn mô hình dự báo cho một nhà máy mới.","Kies een voorspelmodel voor een nieuwe fabriek."],
   "Learning objective": ["Objectif pédagogique","Mục tiêu học tập","Leerdoel"],
   "First comparison": ["Première comparaison","So sánh đầu tiên","Eerste vergelijking"],
   "Why it matters": ["Enjeu pratique","Ý nghĩa thực tiễn","Waarom dit telt"],
