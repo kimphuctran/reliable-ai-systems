@@ -7,7 +7,7 @@
 <meta name="description" content="@@QUESTION@@ An interactive companion to @@NAME@@">
 <style>
 *{box-sizing:border-box}
-:root{--ink:#142d3b;--acc:#006e67;--ground:#f7f5ef;--soft:#526569;--line:#d5dad6;--gold:#ffcf80;--terra:#ad4a2a}
+:root{--subheading:#226E93;--ink:#142d3b;--acc:#006e67;--ground:#f7f5ef;--soft:#526569;--line:#d5dad6;--gold:#ffcf80;--terra:#ad4a2a}
 body{margin:0;color:var(--ink);background:var(--ground);font:16px/1.5 system-ui,-apple-system,'Segoe UI',sans-serif}
 button,select,input{font:inherit;color:inherit;cursor:pointer;accent-color:var(--acc)}
 button,select{border:1px solid #b6c4c0;background:white;font-size:14px;padding:8px 13px;border-radius:6px}
@@ -23,7 +23,7 @@ nav a,.book a{color:inherit;text-decoration:none}
 nav a:hover,.book a:hover{text-decoration:underline}
 nav strong{font:600 19px Georgia,serif}nav .actions{gap:20px}
 .hero{display:grid;grid-template-columns:1.55fr 1fr;gap:6%;padding:33px 0 36px;align-items:center}
-.kicker{font-weight:680;letter-spacing:1.7px;font-size:11px;text-transform:uppercase;color:var(--acc)}
+.kicker{font-weight:680;letter-spacing:1.7px;font-size:11px;text-transform:uppercase;color:var(--subheading)}
 .hero .kicker{color:#97decf}
 h1,h2,p{margin:0}
 h1{font:normal clamp(33px,3.55vw,52px)/1.07 Georgia,'Times New Roman',serif;letter-spacing:-.9px;margin:9px 0 0;text-wrap:balance}
@@ -32,12 +32,12 @@ h1{font:normal clamp(33px,3.55vw,52px)/1.07 Georgia,'Times New Roman',serif;lett
 .book p{font-size:13px;color:#d4e5e9}
 .book .kicker{color:var(--gold);letter-spacing:1.1px}
 .intro{font-size:16px;color:#324d56;padding:16px 0;max-width:1060px}
-.intro strong{font-size:14px;color:var(--acc);margin-right:5px}
+.intro strong{font-size:14px;color:var(--subheading);margin-right:5px}
 .intro .purpose{color:var(--ink);font-weight:550}
 .grid{display:grid;grid-template-columns:325px minmax(0,1fr);align-items:start;gap:22px}
 .panel,details{border:1px solid var(--line);border-radius:11px;background:#fff}
 .panel{padding:21px 23px}
-h2{font:normal 25px/1.15 Georgia,serif;letter-spacing:-.3px}
+h2{color:var(--subheading);font:normal 25px/1.15 Georgia,serif;letter-spacing:-.3px}
 #reset{border:none;background:none;text-decoration:underline;text-underline-offset:4px;padding:3px 0;color:var(--acc)}
 .control{display:block;font-size:14px;font-weight:600;margin-top:19px;border-top:1px solid #e6e9e5;padding-top:16px}
 .control output{font-size:16px;font-weight:700;color:var(--acc);font-variant-numeric:tabular-nums}
@@ -63,7 +63,7 @@ input[type=range]{width:100%;margin:12px 0 2px;height:20px;display:block}
 .actions{gap:9px}
 .panel .actions{padding-top:17px;margin-top:16px;border-top:1px solid #e1e6e2}
 details{margin-top:15px;overflow:hidden}
-summary{padding:14px 18px;cursor:pointer;font-size:14px;font-weight:650}
+summary{color:var(--subheading);padding:14px 18px;cursor:pointer;font-size:14px;font-weight:650}
 .scroll{overflow:auto;max-height:360px;margin:0 12px 14px}
 table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:13px}
 td,th{padding:8px 11px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}td:first-child,th:first-child{text-align:left}
@@ -88,10 +88,10 @@ nav .actions{gap:10px 16px}
 
 .aims{display:grid;grid-template-columns:1fr 1.15fr 1fr;gap:22px;border-block:1px solid var(--line);margin:0 0 20px;padding:14px 0;font-size:14px;line-height:1.45;overflow-wrap:anywhere}
 .aims>div+div{padding-left:22px;border-left:1px solid var(--line)}
-.aims dt{font-weight:700;color:var(--acc);margin-bottom:4px}
+.aims dt{font-weight:700;color:var(--subheading);margin-bottom:4px}
 .aims dd{margin:0}
 .aims details{background:none;border:0;box-shadow:none;padding:0;margin:6px 0 0;overflow:visible}
-.aims summary{font-size:14px;font-weight:600;color:var(--acc);padding:3px 0;cursor:pointer}
+.aims summary{font-size:14px;font-weight:600;padding:3px 0;cursor:pointer}
 .aims p{margin-top:5px}
 @media(max-width:800px){.aims{grid-template-columns:1fr;gap:10px;padding:12px 0;margin-bottom:14px}.aims>div+div{padding:0;border:0}.aims dt{margin:0 5px 0 0}.aims dt,.aims dd{display:inline}.aims details{margin-top:3px}}
 </style>
