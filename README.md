@@ -32,6 +32,11 @@ Open `index.html` to use the experiment offline. Select **Pin comparison**, move
 
 To recompute all available settings and rebuild `index.html`, run `python tools/build.py` from the repository root. The build reads the [book record](book.json) and runs `lab.py` for each setting.
 
+## Project history
+
+This lab draws on my work in 2016–2023 on how prediction models respond to changing operating conditions. In 2026–2027 I prepared and shared this four-factory example so readers can test what happens when the new site is warmer or its cooling system behaves differently.  
+— Kim Phuc Tran
+
 ## Book record
 
 Print ISBN 978-3-032-48405-5 · eBook ISBN 978-3-032-48406-2
